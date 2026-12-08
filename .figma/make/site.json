@@ -1,0 +1,10 @@
+{
+  "description": "A personal portfolio that showcases creative work in a consistent style, helping visitors explore projects and understand the creator’s skills.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
