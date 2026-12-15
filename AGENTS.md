@@ -1,4 +1,4 @@
-# figma-make-app
+# Job Muli Portfolio
 
 React + Vite + Tailwind CSS project running inside Figma Make.
 
